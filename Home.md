@@ -1,6 +1,6 @@
 ### Welcome to the 8bit wiki!
 
-Here you can find a selection of small, graphical BBC BASIC programs, originally created to run on the [@bbcmicrobot](https://twitter.com/bbcmicrobot) twitter account, by [@davidATbailey](https://twitter.com/davidATbailey).
+Here you can find a selection of small, graphical BBC BASIC programs, created by [@davidATbailey](https://twitter.com/davidATbailey) to run on the [@bbcmicrobot](https://twitter.com/bbcmicrobot) twitter account.
 
 Each program (or programme) is minified to fit into the tweet limit of only 280 characters.
 
