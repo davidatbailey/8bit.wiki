@@ -16,7 +16,7 @@ Enjoy!
 * (Deprecated) [BBC Microbot editor](http://editor.8bitkick.cc.s3-website-us-east-1.amazonaws.com/)
 * (Deprecated) [BBC Microbot editor (with tweet compression)](http://editor.8bitkick.cc.s3-website-us-east-1.amazonaws.com?compress=true)
 * [JSBeeb](https://bbc.godbolt.org/)
-* [Beebjit](https://github.com/scarybeasts/beebjit) a high-speed emulator used for "serpinski"
+* [Beebjit](https://github.com/scarybeasts/beebjit) an ultra-fast emulator used for "serpinski"
 2. Paste the program into the emulator.  Pasting may be slow as each keypress is emulated in series.
 
 Note: JSBeeb does not have the (emulated) Acorn Graphics Extension ROM, and therefore cannot run some of the more colourful programs such as "rainbow" and "dither".
